@@ -1,5 +1,5 @@
 ## 🏆 Awards & Competitions
-- **2026.12** 한국항공대학교 드론 강화학습 수업 기말 AI 공중전 대회 (AI Pilot 2D Dogfight, 강화학습 PPO · Self-play) — 수강생 36명 중 1위 · [aircombat-rl-champion](https://github.com/juyoung020/aircombat-rl-champion)
+- **2026.12** 한국항공대학교 드론 강화학습 수업 기말 AI 공중전 대회 (AI Pilot 2D Dogfight, 강화학습 PPO · Self-play) — 수강생 34명 중 1위 (조별 리그 7전 전승 · 결승 4:0) · [aircombat-rl-champion](https://github.com/juyoung020/aircombat-rl-champion)
 - **2026.11** 한국항공대학교 AI융합대학 2026 진로탐색을 위한 Physical AI 해커톤 대회 (로봇팔 모방학습) — 최우수상
 - **2026.09** 제1회 한국항공대학교 총장배 AI Pilot Top Gun Challenge — 290팀 중 본선 8강, 한화시스템 사장상
 - **2026.07** 2026 AI·SW중심대학 디지털 경진대회 AI부문 「AI Agent 행동(Action) 의사결정 예측 챌린지」 — 269팀 중 27위 · Team InferAct
